@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Marie Drapalova — Senior Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a0a0f;--paper:#f5f2ec;--gold:#c9a84c;--gold-light:#e8d08a;--teal:#2a6b6b;--teal-light:#3d9b9b;--muted:#6b6860}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--ink);color:var(--paper);font-family:Syne,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:9;opacity:.5}
+a{color:inherit}.hero{min-height:100vh;display:grid;grid-template-rows:auto 1fr auto;position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 60% at 80% 20%,rgba(201,168,76,.08),transparent 60%),radial-gradient(ellipse 40% 50% at 10% 80%,rgba(42,107,107,.1),transparent 60%),linear-gradient(160deg,#0a0a0f,#0f0f1a 40%,#0a0a0f)}
+.hero:after{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0,rgba(255,255,255,.02) 1px,transparent 1px,transparent 80px)}
+.nav{position:relative;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:2rem 4rem;border-bottom:.5px solid rgba(255,255,255,.06)}
+.nav-logo,.nav a,.mono{font-family:"DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase}.nav-logo{font-size:11px;color:var(--gold)}.nav-links{display:flex;gap:2.5rem;list-style:none}.nav a{font-size:11px;color:rgba(245,242,236,.5);text-decoration:none}.nav a:hover{color:var(--gold)}
+.hero-content{position:relative;z-index:10;display:flex;flex-direction:column;justify-content:center;padding:4rem}.badge{display:inline-flex;width:fit-content;align-items:center;gap:8px;background:rgba(61,155,155,.1);border:.5px solid rgba(61,155,155,.3);padding:8px 16px;margin-bottom:2.5rem;color:var(--teal-light);font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--teal-light);animation:pulse 2s infinite}.eyebrow{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:2rem;display:flex;gap:1rem;align-items:center}.eyebrow:before{content:"";width:40px;height:1px;background:var(--gold)}
+h1{font-family:"Playfair Display",serif;font-size:clamp(64px,9vw,128px);font-weight:900;line-height:.9;letter-spacing:-.02em;margin-bottom:2rem}h1 em{font-style:italic;color:var(--gold);display:block}.tagline{font-size:16px;color:rgba(245,242,236,.58);max-width:660px;line-height:1.8;margin-bottom:3rem}
+.ctas{display:flex;gap:1rem;flex-wrap:wrap}.btn{padding:14px 32px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:.3s}.btn.primary{background:var(--gold);color:var(--ink)}.btn.outline{border:1px solid rgba(255,255,255,.2)}.btn:hover{transform:translateY(-2px)}
+.stats{position:absolute;right:4rem;bottom:6rem;z-index:10;display:flex;flex-direction:column;gap:2rem}.stat{text-align:right;border-right:1px solid rgba(201,168,76,.3);padding-right:1.5rem}.num{font-family:"Playfair Display",serif;font-size:36px;color:var(--gold);font-weight:700}.label{font-family:"DM Mono",monospace;font-size:10px;color:rgba(255,255,255,.35);letter-spacing:.15em;text-transform:uppercase}
+.marquee{background:var(--gold);padding:1rem 0;overflow:hidden}.track{display:flex;width:max-content;animation:marquee 24s linear infinite}.track span{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.2em;color:var(--ink);text-transform:uppercase;padding:0 2rem;white-space:nowrap}
+.open{background:#0f1a0f;border-top:.5px solid rgba(61,155,155,.2);border-bottom:.5px solid rgba(61,155,155,.2);padding:1.25rem 4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.open span{font-family:"DM Mono",monospace;font-size:11px;color:var(--teal-light);letter-spacing:.12em;text-transform:uppercase}.chips{display:flex;gap:10px;flex-wrap:wrap}.chip{padding:5px 14px;border:.5px solid rgba(61,155,155,.3)}
+section{padding:8rem 4rem}.section-paper{background:var(--paper);color:var(--ink)}.section-dark{background:var(--ink)}.section-label{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:3rem;display:flex;gap:1rem;align-items:center}.section-label:after{content:"";width:60px;height:1px;background:currentColor}.section-paper .section-label{color:var(--teal)}
+h2{font-family:"Playfair Display",serif;font-size:clamp(36px,5vw,64px);line-height:1.1;letter-spacing:-.02em}h2 em{font-style:italic;color:var(--gold)}.section-paper h2 em{color:var(--teal)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;margin-top:4rem}.about p{font-size:17px;line-height:1.8;color:rgba(245,242,236,.75);margin-bottom:1.5rem}.about strong{color:var(--paper)}.quote{background:rgba(201,168,76,.06);border-left:2px solid var(--gold);padding:1.5rem 2rem;margin-top:2rem;font-family:"Playfair Display",serif;font-style:italic;font-size:18px;line-height:1.6;color:rgba(245,242,236,.85)}
+.details{display:flex;flex-direction:column;gap:1.5rem}.row{padding-bottom:1.5rem;border-bottom:.5px solid rgba(255,255,255,.08)}.key{display:block;font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:5px}.val{font-size:15px;color:var(--paper)}
+.skills{background:#0d0d18}.skills-grid,.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:4rem;background:rgba(255,255,255,.05)}.skill,.project{background:#0d0d18;padding:2.5rem 2rem}.skill:hover,.project:hover{background:rgba(201,168,76,.04)}.icon{font-size:24px;margin-bottom:1rem}.cat{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:.75rem}.name{font-family:"Playfair Display",serif;font-size:21px;font-weight:700;margin-bottom:1rem}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-family:"DM Mono",monospace;font-size:10px;padding:4px 10px;border:.5px solid rgba(255,255,255,.12);color:rgba(245,242,236,.58)}.gold{border-color:rgba(201,168,76,.4);color:var(--gold-light)}
+.timeline{margin-top:4rem;position:relative}.timeline:before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--teal),rgba(42,107,107,.1))}.exp{display:grid;grid-template-columns:220px 1fr;gap:3rem;padding:3rem 0;border-bottom:.5px solid rgba(10,10,15,.08);position:relative}.exp:before{content:"";position:absolute;left:-5px;top:3.5rem;width:10px;height:10px;border-radius:50%;background:var(--teal);border:2px solid var(--paper)}.left{padding-left:2rem}.period{font-family:"DM Mono",monospace;font-size:11px;color:var(--teal);letter-spacing:.1em;margin-bottom:.5rem}.company{font-family:"Playfair Display",serif;font-size:22px;font-weight:700}.loc{font-family:"DM Mono",monospace;font-size:12px;color:var(--muted);letter-spacing:.08em}.role{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:1rem}.desc{font-size:15px;line-height:1.8;color:rgba(10,10,15,.7);margin-bottom:1rem}.ach{display:flex;flex-direction:column;gap:.5rem}.ach div{font-size:14px;color:rgba(10,10,15,.75);line-height:1.6}.ach div:before{content:"→";color:var(--teal);font-weight:700;margin-right:.75rem}.stack{display:flex;gap:6px;flex-wrap:wrap;margin-top:1.5rem}.stack span{font-family:"DM Mono",monospace;font-size:10px;padding:4px 10px;background:rgba(42,107,107,.08);border:.5px solid rgba(42,107,107,.25);color:var(--teal)}
+.projects{background:#07070f}.projects-grid{grid-template-columns:1fr 1fr;background:rgba(255,255,255,.04)}.project{background:#07070f;position:relative;padding:3rem}.project:before{content:attr(data-num);position:absolute;right:2rem;top:1.5rem;font-family:"Playfair Display",serif;font-size:72px;color:rgba(255,255,255,.035);font-weight:900}.project p{font-size:14px;line-height:1.75;color:rgba(245,242,236,.52);margin:1rem 0 1.5rem}.metrics{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.5rem}.metric-num{font-family:"Playfair Display",serif;font-size:25px;color:var(--gold);font-weight:700}.metric-label{font-family:"DM Mono",monospace;font-size:10px;color:rgba(245,242,236,.35);letter-spacing:.1em;text-transform:uppercase}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:4rem}.edu-card{border:.5px solid rgba(10,10,15,.12);padding:2.5rem;position:relative}.edu-card:before{content:"";position:absolute;top:0;left:0;width:3px;height:100%;background:var(--teal)}.degree{font-family:"DM Mono",monospace;font-size:10px;color:var(--teal);letter-spacing:.2em;text-transform:uppercase;margin-bottom:.75rem}.school{font-family:"Playfair Display",serif;font-size:22px;font-weight:700}.field{font-size:14px;color:var(--muted);margin:.5rem 0}.year{font-family:"DM Mono",monospace;font-size:13px;color:var(--teal)}
+.contact{text-align:center;position:relative;overflow:hidden}.contact:before{content:"HIRE";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:"Playfair Display",serif;font-size:280px;font-weight:900;color:rgba(255,255,255,.015)}.contact>*{position:relative}.contact p{color:rgba(245,242,236,.45);margin:1rem auto 3rem;max-width:540px;line-height:1.7}.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:1.5rem;margin-bottom:4rem}.contact-link{display:flex;flex-direction:column;gap:6px;text-decoration:none;padding:1.5rem 2rem;border:.5px solid rgba(255,255,255,.08);min-width:170px}.contact-link:hover{border-color:var(--gold);background:rgba(201,168,76,.04)}.contact-link span:first-child{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}.contact-link span:last-child{font-size:13px;color:var(--paper)}.footer{border-top:.5px solid rgba(255,255,255,.06);padding-top:2rem;font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.15em;color:rgba(255,255,255,.22);text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}.reveal.visible{opacity:1;transform:none}@keyframes marquee{to{transform:translateX(-50%)}}@keyframes pulse{50%{opacity:.5;transform:scale(.8)}}
+@media(max-width:768px){.nav{padding:1.5rem 2rem}.nav-links,.stats{display:none}.hero-content,section,.open{padding:4rem 2rem}.about-grid,.skills-grid,.projects-grid,.edu-grid,.exp{grid-template-columns:1fr}.timeline:before,.exp:before{display:none}.left{padding-left:0}.contact-links{flex-direction:column;align-items:center}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <nav class="nav"><div class="nav-logo">MD // Portfolio 2026</div><ul class="nav-links"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Impact</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <div class="hero-content">
+    <div class="badge"><span class="dot"></span>Senior Software Engineer · Real-Time Communications</div>
+    <div class="eyebrow">Distributed Systems · Voice Platforms</div>
+    <h1>Marie<em>Drapalova.</em></h1>
+    <p class="tagline">Building high-scale, low-latency distributed systems for real-time voice platforms, softphone products, SIP media infrastructure, and AI-assisted automation tools — with 7+ years of end-to-end engineering experience.</p>
+    <div class="ctas"><a href="mailto:marie.drapalova8@gmail.com" class="btn primary">Get in touch →</a><a href="https://Linkedin.com/marie-drapalova" target="_blank" class="btn outline">LinkedIn Profile</a></div>
+  </div>
+  <div class="stats"><div class="stat"><div class="num">7+</div><div class="label">Years experience</div></div><div class="stat"><div class="num">32K</div><div class="label">Concurrent streams</div></div><div class="stat"><div class="num">1.3M</div><div class="label">Daily calls</div></div><div class="stat"><div class="num">99.99%</div><div class="label">Platform uptime</div></div></div>
+</section>
+
+<div class="marquee"><div class="track"><span>Java · C++ · Go · Python · SIP · WebRTC · AWS · MySQL · Hazelcast · React · Angular ·</span><span>Java · C++ · Go · Python · SIP · WebRTC · AWS · MySQL · Hazelcast · React · Angular ·</span></div></div>
+<div class="open"><span>⚡ Real-time systems · Voice infrastructure · Platform reliability</span><div class="chips"><span class="chip">Backend Architecture</span><span class="chip">Distributed Systems</span><span class="chip">Media Proxy</span><span class="chip">Cloud Infrastructure</span></div></div>
+
+<section class="section-dark about" id="about">
+  <div class="section-label reveal">01 — About</div>
+  <h2 class="reveal">Engineering reliable systems<br><em>at communication scale.</em></h2>
+  <div class="about-grid">
+    <div class="reveal">
+      <p>I'm a <strong>Senior Software Engineer</strong> based in Jersey City, NJ, focused on high-scale, low-latency distributed systems, real-time communications, and production platform reliability.</p>
+      <p>At <strong>JP Morgan Chase</strong>, I work on communication platforms spanning NA, EMEA, and APAC across 6 data centers, supporting millions of live user sessions while maintaining high availability.</p>
+      <p>My work spans Java SIP signaling, C++ media proxy infrastructure, WebRTC softphone products, database migrations, platform resiliency, and AI-assisted automation for enterprise device testing.</p>
+      <div class="quote">“I build systems that survive real traffic: resilient, observable, scalable, and fast enough for real-time communication.”</div>
+    </div>
+    <div class="details reveal">
+      <div class="row"><span class="key">Location</span><span class="val">Jersey City, NJ</span></div>
+      <div class="row"><span class="key">Specialization</span><span class="val">Distributed systems · SIP/WebRTC · Media proxy · Cloud platforms</span></div>
+      <div class="row"><span class="key">Current Focus</span><span class="val">Real-time communication architecture across global data centers</span></div>
+      <div class="row"><span class="key">Email</span><span class="val">marie.drapalova8@gmail.com</span></div>
+      <div class="row"><span class="key">Phone</span><span class="val">(862) 207-9148</span></div>
+      <div class="row"><span class="key">LinkedIn</span><span class="val">Linkedin.com/marie-drapalova</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="section-label reveal">02 — Expertise</div>
+  <h2 class="reveal">The stack behind<br><em>real-time reliability.</em></h2>
+  <div class="skills-grid">
+    <div class="skill reveal"><div class="icon">⚙️</div><div class="cat">Languages</div><div class="name">Systems & Backend</div><div class="tags"><span class="tag gold">Java</span><span class="tag gold">C++</span><span class="tag">Go</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">SQL</span></div></div>
+    <div class="skill reveal"><div class="icon">📞</div><div class="cat">Real-Time Systems</div><div class="name">Voice & Media</div><div class="tags"><span class="tag gold">SIP</span><span class="tag gold">WebRTC</span><span class="tag">TURN</span><span class="tag">SRTP</span><span class="tag">GStreamer</span><span class="tag">gRPC</span><span class="tag">REST</span></div></div>
+    <div class="skill reveal"><div class="icon">☁️</div><div class="cat">Cloud & DevOps</div><div class="name">AWS Platform</div><div class="tags"><span class="tag gold">EC2</span><span class="tag gold">Lambda</span><span class="tag">S3</span><span class="tag">SQS</span><span class="tag">ECS</span><span class="tag">EKS</span><span class="tag">Terraform</span><span class="tag">Jenkins</span><span class="tag">CI/CD</span></div></div>
+    <div class="skill reveal"><div class="icon">🧩</div><div class="cat">Application</div><div class="name">UI & Frameworks</div><div class="tags"><span class="tag gold">Spring Boot</span><span class="tag">Hibernate</span><span class="tag">React</span><span class="tag">Angular</span><span class="tag">Next.js</span><span class="tag">Redux</span><span class="tag">Electron</span></div></div>
+    <div class="skill reveal"><div class="icon">🗄️</div><div class="cat">Data & Platform</div><div class="name">Storage & Messaging</div><div class="tags"><span class="tag gold">MySQL</span><span class="tag gold">MariaDB</span><span class="tag">Redis</span><span class="tag">Hazelcast</span><span class="tag">RabbitMQ</span><span class="tag">OAuth2</span><span class="tag">mTLS</span></div></div>
+    <div class="skill reveal"><div class="icon">📊</div><div class="cat">Observability</div><div class="name">Production Readiness</div><div class="tags"><span class="tag gold">Splunk</span><span class="tag gold">Dynatrace</span><span class="tag">CloudWatch</span><span class="tag">Postman</span><span class="tag">JMeter</span><span class="tag">JUnit</span><span class="tag">Maven</span></div></div>
+  </div>
+</section>
+
+<section class="section-paper" id="experience">
+  <div class="section-label reveal">03 — Experience</div>
+  <h2 class="reveal">Communication systems, <em>scaled</em><br>across regions.</h2>
+  <div class="timeline">
+    <div class="exp reveal"><div class="left"><div class="period">Jan 2025 — Present</div><div class="company">JP Morgan Chase</div><div class="loc">Senior Software Engineer</div></div><div><div class="role">Backend Architecture · Global Communication Platform</div><p class="desc">Owns technical design and backend architecture for a real-time communication platform spanning NA, EMEA, and APAC across 6 data centers.</p><div class="ach"><div>Maintains 99.99% uptime across global platform deployments</div><div>Leads cross-regional rollouts for an average of 3M live user sessions per day</div><div>Serves as primary escalation for incidents, achieving MTTR under 15 minutes</div></div><div class="stack"><span>AWS</span><span>Distributed Systems</span><span>Incident Response</span><span>Platform Architecture</span></div></div></div>
+    <div class="exp reveal"><div class="left"><div class="period">Jan 2023 — Dec 2024</div><div class="company">JP Morgan Chase</div><div class="loc">Software Engineer III</div></div><div><div class="role">SIP Signaling · C++ Media Proxy</div><p class="desc">Scaled core media and signaling systems from prototype-level traffic to large concurrent stream volume with low-latency session setup.</p><div class="ach"><div>Scaled Java SIP signaling and C++ media proxy from 2K to 32K concurrent streams</div><div>Handled approximately 488 MB/sec peak media throughput</div><div>Improved session distribution with least-connections routing, keeping per-node load within ±10%</div><div>Improved Hazelcast consistency from ~90% to 99% by migrating critical user session cache to CP mode</div><div>Reduced p50 call setup latency to ~425 ms and p95 to ~1.5 s</div></div><div class="stack"><span>Java</span><span>C++</span><span>SIP</span><span>Hazelcast</span><span>JVM</span></div></div></div>
+    <div class="exp reveal"><div class="left"><div class="period">Jan 2021 — Dec 2022</div><div class="company">JP Morgan Chase</div><div class="loc">Software Engineer II</div></div><div><div class="role">Softphone Product · Backend Auth</div><p class="desc">Developed cross-platform softphone features for web and Windows products serving enterprise communication workflows.</p><div class="ach"><div>Built softphone features handling ~1.3M daily calls and 45K peak concurrent calls</div><div>Developed backend authentication, authorization, and user management for ~200K users</div><div>Reduced user startup latency from ~5s to under 50ms</div><div>Led zero-downtime migration of 55M records from MariaDB to MySQL</div></div><div class="stack"><span>WebRTC</span><span>React</span><span>Electron</span><span>MySQL</span><span>OAuth2</span></div></div></div>
+    <div class="exp reveal"><div class="left"><div class="period">Jun 2018 — Dec 2020</div><div class="company">JP Morgan Chase</div><div class="loc">Software Engineer I</div></div><div><div class="role">AI-Assisted Testing · Patent</div><p class="desc">Built enterprise device testing automation for Cisco phone fleets, combining distributed execution with computer vision and OCR verification.</p><div class="ach"><div>Built an automated phone-testing tool for ~300K Cisco devices, saving $250K/year</div><div>Integrated computer vision and OCR to extract call data from PNG screenshots</div><div>Earned U.S. Patent No. 11,528,356 B2 for the verification system innovation</div></div><div class="stack"><span>Python</span><span>Computer Vision</span><span>OCR</span><span>Multithreading</span></div></div></div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="section-label reveal">04 — Featured Impact</div>
+  <h2 class="reveal">Built, scaled,<br><em>and measured.</em></h2>
+  <div class="projects-grid">
+    <div class="project reveal" data-num="01"><div class="cat">Real-Time Media · SIP · C++</div><div class="name">High-Scale SIP Media Proxy</div><p>Scaled a SIP media proxy and signaling layer from 2K to 32K concurrent streams with variable downstream fan-out and improved routing under high load.</p><div class="metrics"><div><div class="metric-num">32K</div><div class="metric-label">Concurrent streams</div></div><div><div class="metric-num">488 MB/s</div><div class="metric-label">Peak throughput</div></div></div><div class="tags"><span class="tag gold">Java</span><span class="tag gold">C++</span><span class="tag">SIP</span><span class="tag">Media Proxy</span></div></div>
+    <div class="project reveal" data-num="02"><div class="cat">Softphone · WebRTC</div><div class="name">Enterprise Softphone Platform</div><p>Delivered web and Windows softphone features for hundreds of thousands of enterprise users, including calling, voicemail, conferencing, transfers, auth, and user management.</p><div class="metrics"><div><div class="metric-num">1.3M</div><div class="metric-label">Daily calls</div></div><div><div class="metric-num">45K</div><div class="metric-label">Peak concurrent calls</div></div></div><div class="tags"><span class="tag gold">WebRTC</span><span class="tag gold">Kandy SDK</span><span class="tag">React</span><span class="tag">Electron</span></div></div>
+    <div class="project reveal" data-num="03"><div class="cat">Database · Reliability</div><div class="name">Zero-Downtime Database Migration</div><p>Led migration of 55M records from MariaDB to MySQL while preserving fast, reliable access for critical communication services.</p><div class="metrics"><div><div class="metric-num">55M</div><div class="metric-label">Records moved</div></div><div><div class="metric-num">0</div><div class="metric-label">Downtime</div></div></div><div class="tags"><span class="tag gold">MariaDB</span><span class="tag gold">MySQL</span><span class="tag">SQL</span><span class="tag">Liquibase</span></div></div>
+    <div class="project reveal" data-num="04"><div class="cat">AI Automation · Patent</div><div class="name">Automated Cisco Device Testing</div><p>Built an AI-assisted automated testing platform using computer vision and OCR to verify enterprise phone behavior across a fleet of Cisco devices.</p><div class="metrics"><div><div class="metric-num">300K</div><div class="metric-label">Phone devices</div></div><div><div class="metric-num">$250K</div><div class="metric-label">Annual savings</div></div></div><div class="tags"><span class="tag gold">Python</span><span class="tag gold">OCR</span><span class="tag">Computer Vision</span><span class="tag">US Patent</span></div></div>
+  </div>
+</section>
+
+<section class="section-paper" id="education">
+  <div class="section-label reveal">05 — Education & Patent</div>
+  <h2 class="reveal">Academic foundation &<br><em>recognized innovation.</em></h2>
+  <div class="edu-grid">
+    <div class="edu-card reveal"><div class="degree">Bachelor of Engineering</div><div class="school">Grove School of Engineering</div><div class="field">Electrical Engineering · CUNY City College of New York</div><div class="year">Aug 2012 — Jun 2017 · New York, USA</div></div>
+    <div class="edu-card reveal"><div class="degree">US Patent</div><div class="school">Method and system for verifying the operability of a target device</div><div class="field">US Patent No. 11,528,356 B2</div><div class="year">Issued Dec 13, 2022</div></div>
+  </div>
+</section>
+
+<section class="contact section-dark" id="contact">
+  <div class="section-label reveal">06 — Contact</div>
+  <h2 class="reveal">Ready to build<br><em>reliable systems?</em></h2>
+  <p>Available for senior software engineering roles focused on distributed systems, backend platforms, real-time communication, cloud infrastructure, and platform reliability.</p>
+  <div class="contact-links">
+    <a href="mailto:marie.drapalova8@gmail.com" class="contact-link"><span>Email</span><span>marie.drapalova8@gmail.com</span></a>
+    <a href="tel:+18622079148" class="contact-link"><span>Phone</span><span>(862) 207-9148</span></a>
+    <a href="https://Linkedin.com/marie-drapalova" target="_blank" class="contact-link"><span>LinkedIn</span><span>marie-drapalova</span></a>
+  </div>
+  <div class="footer">Marie Drapalova · Senior Software Engineer · Jersey City, NJ · 2026</div>
+</section>
+
+<script>
+const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
